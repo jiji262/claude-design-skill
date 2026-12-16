@@ -8,6 +8,7 @@
 
 **已上架 skills.sh：** [skills.sh/jiji262/claude-design-skill/claude-design](https://skills.sh/jiji262/claude-design-skill/claude-design)
 
+
 ```bash
 npx skills add jiji262/claude-design-skill -g
 ```
