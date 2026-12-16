@@ -8,6 +8,8 @@ Adapted from Claude.ai's internal *Design* product system prompt, restructured t
 
 **Available on skills.sh:** [skills.sh/jiji262/claude-design-skill/claude-design](https://skills.sh/jiji262/claude-design-skill/claude-design)
 
+> I use Claude Code and Codex on real work every day, and post the configs, bills and failures on X (in Chinese): [@linghucong](https://x.com/linghucong)
+
 ```bash
 npx skills add jiji262/claude-design-skill -g
 ```

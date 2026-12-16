@@ -8,6 +8,8 @@
 
 **已上架 skills.sh：** [skills.sh/jiji262/claude-design-skill/claude-design](https://skills.sh/jiji262/claude-design-skill/claude-design)
 
+> 作者每天用 Claude Code 和 Codex 写代码，跑过的配置、账单和翻车现场都发在 X：[@linghucong](https://x.com/linghucong)
+
 ```bash
 npx skills add jiji262/claude-design-skill -g
 ```
